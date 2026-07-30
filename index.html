@@ -1,0 +1,144 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CodeAlpha - Responsive Image Gallery</title>
+    <link rel="stylesheet" href="style.css" />
+    <!-- Font Awesome for Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <h1>Interactive Image Gallery</h1>
+      <p>CodeAlpha Frontend Development Task 1</p>
+    </header>
+
+    <!-- Filter Buttons -->
+    <div class="filter-buttons">
+      <button class="btn active" data-filter="all">All</button>
+      <button class="btn" data-filter="nature">Nature</button>
+      <button class="btn" data-filter="architecture">Architecture</button>
+      <button class="btn" data-filter="tech">Tech</button>
+    </div>
+
+    <!-- Image Gallery Grid -->
+    <div class="gallery">
+      <div class="gallery-item" data-category="nature">
+        <img src="https://picsum.photos/id/10/800/600" alt="Forest Trail" />
+        <div class="overlay"><span>Nature</span></div>
+      </div>
+      <div class="gallery-item" data-category="architecture">
+        <img
+          src="https://picsum.photos/id/1040/800/600"
+          alt="Modern Building"
+        />
+        <div class="overlay"><span>Architecture</span></div>
+      </div>
+      <div class="gallery-item" data-category="tech">
+        <img src="https://picsum.photos/id/0/800/600" alt="Laptop Workspace" />
+        <div class="overlay"><span>Tech</span></div>
+      </div>
+      <div class="gallery-item" data-category="tech">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSFRdracTPBsM593cOJ5lP31MdV9-A1a2A0M5bs2jPzSxHKtAuuUrFNjYU&s=10"
+          alt="humenwithsystem"
+        />
+        <div class="overlay"><span>Tech</span></div>
+      </div>
+      <div class="gallery-item" data-category="tech">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTiBm4buWYlXVJO-xKsmpmeAKZC0kR8g7YI2debgTCbHA&s=10"
+          alt="humenvsroghot"
+        />
+        <div class="overlay"><span>Tech</span></div>
+      </div>
+      <div class="gallery-item" data-category="tech">
+        <img
+          src="https://images.wsj.net/im-07951141?width=1280&height=857"
+          alt="humenwithai"
+        />
+        <div class="overlay"><span>Tech</span></div>
+      </div>
+      <div class="gallery-item" data-category="tech">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTRVH5tNNQCQMuNEOdMK-7bL3oCxnSU3pdpIyJneo33NQ&s=10"
+          alt="boywithai"
+        />
+        <div class="overlay"><span>Tech</span></div>
+      </div>
+      <div class="gallery-item" data-category="nature">
+        <img src="https://picsum.photos/id/28/800/600" alt="Mountain Peak" />
+
+        <div class="overlay"><span>Nature</span></div>
+      </div>
+      <div class="gallery-item" data-category="nature">
+        <img
+          src="https://w0.peakpx.com/wallpaper/476/611/HD-wallpaper-true-love-bird-black-flower-lake-leaves-lotus-nature-white-thumbnail.jpg"
+          alt="birds love"
+        />
+        <div class="overlay"><span>Nature</span></div>
+      </div>
+      <div class="gallary gallery-item" data-category="nature">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR3szYEc6wvz0zSWrT_ISiL57YVy7vs3pEMVmzXd2E9wYuJRyldjsRmHZHk&s=10"
+          alt="butterfly"
+        />
+        <div class="overlay"><span>Nature</span></div>
+      </div>
+      <dic class="gallery-item" data-category="nature">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSa7LTYAufqYdH-0cmWjEOjuwvM2fbyJ16Qc5JGgUVpcidqlAiNSAU1OG8&s=10"
+          alt="sun rise"
+        />
+        <div class="overlay"><span>Nature</span></div>
+      </dic>
+      <div class="gallery-item" data-category="nature">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRRXBRtX0s0Ty4mPrVLAwSDnHrqxtO3X9pznS5DzkMgDJwXB1eRgkMZcbPw&s=10"
+          alt="paddyfeild"
+        />
+        <div class="overlay"><span>Nature</span></div>
+      </div>
+      <div class="gallery-item" data-category="architecture">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROgp8qRS7hI0PK5LVkl8GyG3NZFJQkaCV7JXqgJrLMBJ45_VDzuFJrguw&s=10"
+          alt="tajmahal"
+        />
+        <div class="overlay"><span>Architecture</span></div>
+      </div>
+      <div class="gallery-item" data-category="architecture">
+        <img
+          src="https://static.vecteezy.com/system/resources/thumbnails/016/672/396/small/berlin-cathedral-germany-photo.jpg"
+          alt="building"
+        />
+        <div class="overlay"><span>Architecture</span></div>
+      </div>
+      <div class="gallery-item" data-category="architecture">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRAfXEcTuYjfwv8VKfs_NgVHc3fYt04yEb2nOsK5IROSA&s=10"
+          alt="stonebuilding"
+        />
+        <div class="overlay"><span>Architecture</span></div>
+      </div>
+      <div class="gallery-item" data-category="tech">
+        <img src="https://picsum.photos/id/160/800/600" alt="Phone Setup" />
+
+        <div class="overlay"><span>Tech</span></div>
+      </div>
+    </div>
+
+    <!-- Lightbox Modal -->
+    <div class="lightbox" id="lightbox">
+      <span class="close-btn">&times;</span>
+      <button class="prev-btn"><i class="fas fa-chevron-left"></i></button>
+      <img class="lightbox-img" id="lightbox-img" src="" alt="" />
+      <button class="next-btn"><i class="fas fa-chevron-right"></i></button>
+    </div>
+
+    <script src="script.js"></script>
+  </body>
+</html>
